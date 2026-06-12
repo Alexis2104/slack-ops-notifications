@@ -1,0 +1,65 @@
+{
+  "blocks": [
+    {
+      "type": "header",
+      "text": {
+        "type": "plain_text",
+        "text": "💳 Pago pendiente de confirmación",
+        "emoji": true
+      }
+    },
+    {
+      "type": "section",
+      "text": {
+        "type": "mrkdwn",
+        "text": "<@{accounting_user_id}>, se requiere su revisión y confirmación para el siguiente pago."
+      }
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "section",
+      "fields": [
+        {
+          "type": "mrkdwn",
+          "text": "*N.° de pedido:*\n{order_number}"
+        },
+        {
+          "type": "mrkdwn",
+          "text": "*Cliente:*\n{customer_name}"
+        },
+        {
+          "type": "mrkdwn",
+          "text": "*Método de pago:*\n{payment_method}"
+        },
+        {
+          "type": "mrkdwn",
+          "text": "*Monto:*\n{amount}"
+        },
+        {
+          "type": "mrkdwn",
+          "text": "*Referencia bancaria:*\n{bank_reference}"
+        }
+      ]
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "actions",
+      "elements": [
+        {
+          "type": "button",
+          "text": {
+            "type": "plain_text",
+            "text": "Confirmar pago",
+            "emoji": true
+          },
+          "style": "primary",
+          "url": "https://erp.example.com/payments/{order_number}"
+        }
+      ]
+    }
+  ]
+}

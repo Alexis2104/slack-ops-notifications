@@ -1,0 +1,80 @@
+{
+  "blocks": [
+    {
+      "type": "header",
+      "text": {
+        "type": "plain_text",
+        "text": "⚠️ Incidencia reportada en pedido",
+        "emoji": true
+      }
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "section",
+      "fields": [
+        {
+          "type": "mrkdwn",
+          "text": "*N.° de pedido:*\n{order_number}"
+        },
+        {
+          "type": "mrkdwn",
+          "text": "*Tipo de incidencia:*\n{incident_type}"
+        },
+        {
+          "type": "mrkdwn",
+          "text": "*Reportado por:*\n{reported_by}"
+        },
+        {
+          "type": "mrkdwn",
+          "text": "*Cliente afectado:*\n{customer_name}"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "text": {
+        "type": "mrkdwn",
+        "text": "*Descripción de la incidencia:*\n{description}"
+      }
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "actions",
+      "elements": [
+        {
+          "type": "button",
+          "text": {
+            "type": "plain_text",
+            "text": "Ver pedido",
+            "emoji": true
+          },
+          "style": "primary",
+          "url": "https://erp.example.com/orders/{order_number}"
+        },
+        {
+          "type": "button",
+          "text": {
+            "type": "plain_text",
+            "text": "Marcar como resuelta",
+            "emoji": true
+          },
+          "style": "danger",
+          "value": "resolve_{order_number}"
+        }
+      ]
+    },
+    {
+      "type": "context",
+      "elements": [
+        {
+          "type": "mrkdwn",
+          "text": "🕒 Incidencia reportada el {reported_at}"
+        }
+      ]
+    }
+  ]
+}
