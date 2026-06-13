@@ -1,0 +1,73 @@
+{
+  "blocks": [
+    {
+      "type": "header",
+      "text": {
+        "type": "plain_text",
+        "text": "💬 Chat sin responder en CRM",
+        "emoji": true
+      }
+    },
+    {
+      "type": "section",
+      "text": {
+        "type": "mrkdwn",
+        "text": "<@{advisor_user_id}>, tiene una conversación pendiente de atención. Por favor, responda a la brevedad para no afectar la experiencia del cliente."
+      }
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "section",
+      "fields": [
+        {
+          "type": "mrkdwn",
+          "text": "*Cliente:*\n{customer_name}"
+        },
+        {
+          "type": "mrkdwn",
+          "text": "*Canal:*\n{channel}"
+        },
+        {
+          "type": "mrkdwn",
+          "text": "*Tiempo de espera:*\n{waiting_time}"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "text": {
+        "type": "mrkdwn",
+        "text": "*Último mensaje del cliente:*\n_{last_message_preview}_"
+      }
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "actions",
+      "elements": [
+        {
+          "type": "button",
+          "text": {
+            "type": "plain_text",
+            "text": "Abrir conversación",
+            "emoji": true
+          },
+          "style": "primary",
+          "url": "https://crm.example.com/chats/{chat_id}"
+        }
+      ]
+    },
+    {
+      "type": "context",
+      "elements": [
+        {
+          "type": "mrkdwn",
+          "text": "⏳ Este chat lleva *{waiting_time}* sin recibir respuesta."
+        }
+      ]
+    }
+  ]
+}

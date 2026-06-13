@@ -1,0 +1,86 @@
+{
+  "blocks": [
+    {
+      "type": "header",
+      "text": {
+        "type": "plain_text",
+        "text": "📋 Pedido pendiente de preparación.",
+        "emoji": true
+      }
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "section",
+      "fields": [
+        {
+          "type": "mrkdwn",
+          "text": "*N.° de pedido:*\n{order_number}"
+        },
+        {
+          "type": "mrkdwn",
+          "text": "*Cliente:*\n{customer_name}"
+        },
+        {
+          "type": "mrkdwn",
+          "text": "*Teléfono:*\n{customer_phone}"
+        },
+        {
+          "type": "mrkdwn",
+          "text": "*Método de envío:*\n{transport_method}"
+        },
+        {
+          "type": "mrkdwn",
+          "text": "*Método de pago:*\n{payment_method}"
+        },
+        {
+          "type": "mrkdwn",
+          "text": "*Total:*\n{total}"
+        },
+        {
+          "type": "mrkdwn",
+          "text": "*Municipio:*\n{municipality}"
+        },
+        {
+          "type": "mrkdwn",
+          "text": "*Departamento:*\n{department}"
+        }
+      ]
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "section",
+      "text": {
+        "type": "mrkdwn",
+        "text": "Por favor, proceda a preparar y despachar el pedido *{order_number}* a la brevedad posible. Verifique el contenido, el método de envío y el estado del pago antes de entregar al transportista."
+      }
+    },
+    {
+      "type": "actions",
+      "elements": [
+        {
+          "type": "button",
+          "text": {
+            "type": "plain_text",
+            "text": "Ver pedido",
+            "emoji": true
+          },
+          "style": "primary",
+          "url": "https://erp.example.com/orders/{order_number}"
+        }
+      ]
+    },
+    {
+      "type": "context",
+      "elements": [
+        {
+          "type": "mrkdwn",
+          "text": "🕒 Pedido creado el {created_at}"
+        }
+      ]
+    }
+  ]
+}
